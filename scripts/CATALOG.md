@@ -24,7 +24,7 @@ One script file per reel sits next to this file (`scripts/<ID>.md`).
 | CF1 | 2026-12-15 | Two days of CAD. Then this happens. | Humor: lost CAD work | uploaded 15 Dec | [CF1](CF1.md) |
 | CF2 | 2026-12-15 | 47 copies | CADFinder: duplicate files | ready | [CF2](CF2.md) |
 | DTS1 | 2026-12-15 | L-shaped | Story/humor: Doodle to Search, retired Ramesh drew it | uploaded 16 Dec ([reel](https://www.instagram.com/reel/DhAu9lSJFY5/)) | [DTS1](DTS1.md) |
-| DTS2 | 2026-12-15 | Charades | Story/humor | ready | [DTS2](DTS2.md) |
+| DTS2 | 2026-12-15 | Charades | Story/humor: Doodle to Search, team plays charades describing a part | uploaded 16 Dec (media 17981019288170989) | [DTS2](DTS2.md) |
 | DTS3 | 2026-12-15 | No drawing | Story/humor | ready | [DTS3](DTS3.md) |
 | SL1 | 2026-12-15 | This bracket broke twice, five years apart | Story: same failure repeats | uploaded 15 Dec | [SL1](SL1.md) |
 | D2 | 2026-12-16 | Day 3: intern vs. boss | Story: intern proves boss wrong (7075 chassis) | ready | [D2](D2.md) |
