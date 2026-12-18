@@ -27,7 +27,7 @@ One script file per reel sits next to this file (`scripts/<ID>.md`).
 | DTS2 | 2026-12-15 | Charades | Story/humor: Doodle to Search, team plays charades describing a part | deleted 17 Dec (underperformed) | [DTS2](DTS2.md) |
 | DTS3 | 2026-12-15 | No drawing | Story/humor | ready | [DTS3](DTS3.md) |
 | SL1 | 2026-12-15 | This bracket broke twice, five years apart | Story: same failure repeats | uploaded 15 Dec | [SL1](SL1.md) |
-| D2 | 2026-12-16 | Day 3: intern vs. boss | Story: intern proves boss wrong (7075 chassis) | ready | [D2](D2.md) |
+| D2 | 2026-12-16 | Day 3: intern vs. boss | Story: intern proves boss wrong (7075 chassis) | uploaded 16 Dec (media 18579669361079915) | [D2](D2.md) |
 
 ## What works (from the numbers so far)
 - Stories and relatable engineering humor with a tag trigger win (SL1: 44.5 s avg watch, 6 shares; W1: 1,972 views).
