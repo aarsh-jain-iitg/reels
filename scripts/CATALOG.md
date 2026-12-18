@@ -19,7 +19,7 @@ One script file per reel sits next to this file (`scripts/<ID>.md`).
 | Q7 | 2026-12-14 | Most 3D search needs a trained model | CADFinder: training-free, local | ready | [Q7](Q7.md) |
 | Q8 | 2026-12-14 | Every match tells you why | CADFinder: explainable matches | ready (Aarsh's favourite) | [Q8](Q8.md) |
 | Q9 | 2026-12-14 | Here is our honest number | CADFinder: benchmark (MRR 0.774, R@5 92%) | ready | [Q9](Q9.md) |
-| Q10 | 2026-12-14 | Have we machined this before? | CADFinder: job-shop quoting | uploaded 18 Dec | [Q10](Q10.md) |
+| Q10 | 2026-12-14 | Have we machined this before? | CADFinder: job-shop quoting | uploaded 18 Dec ([reel](https://www.instagram.com/reel/DhE_u_WhBzK/)) | [Q10](Q10.md) |
 | W1 | 2026-12-15 | Who touched my wall? (3.2 mm wall) | Humor: unexplained design decision | uploaded 15 Dec | [W1](W1.md) |
 | CF1 | 2026-12-15 | Two days of CAD. Then this happens. | Humor: lost CAD work | uploaded 15 Dec | [CF1](CF1.md) |
 | CF2 | 2026-12-15 | 47 copies | CADFinder: duplicate files | uploaded 17 Dec (media 17924178153542152) | [CF2](CF2.md) |
