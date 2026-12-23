@@ -1,0 +1,41 @@
+# Posted to Instagram (@parikalp.me)
+
+Every reel that is live on @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 23, 2026.
+
+## Reels (19 live)
+
+| Posted | Reel | File | Instagram |
+|---|---|---|---|
+| Dec 14, 2026 | 2 million cycles demo | 2026-12-14/ (file not recorded) | https://www.instagram.com/reel/Dg7PwezzFk4/ |
+| Dec 14, 2026 | 6061-T6 bracket, first post | 2026-12-14/ (file not recorded) | https://www.instagram.com/reel/Dg8AgUQBcdj/ |
+| Dec 14, 2026 | ROI math, first post | 2026-12-14/ (file not recorded) | https://www.instagram.com/reel/Dg8AkI4BLNX/ |
+| Dec 14, 2026 | 6061-T6 bracket, second post | 2026-12-14/ (file not recorded) | https://www.instagram.com/reel/Dg8Ant8Oje7/ |
+| Dec 14, 2026 | ROI math, second post | 2026-12-14/ (file not recorded) | https://www.instagram.com/reel/Dg8AuN1IMdh/ |
+| Dec 15, 2026 | Who touched my wall | reels/who-touched-my-wall-v2.mp4 | https://www.instagram.com/reel/Dg-Fn28ow4v/ |
+| Dec 15, 2026 | Two days of CAD | reels/cf1-two-days.mp4 | https://www.instagram.com/reel/Dg-PS_MiNWO/ |
+| Dec 15, 2026 | The bracket that broke twice | reels/sl1-bracket-twice.mp4 | https://www.instagram.com/reel/Dg-pmdWgSQk/ |
+| Dec 16, 2026 | Day 3 intern skit | not in this repo | https://www.instagram.com/reel/Dg_z76aS-rC/ |
+| Dec 16, 2026 | The L-shaped thing | reels/dts1-l-shaped.mp4 | https://www.instagram.com/reel/DhAu9lSJFY5/ |
+| Dec 17, 2026 | 47 copies | reels/cf2-47-copies.mp4 | https://www.instagram.com/reel/DhCZYbQtz15/ |
+| Dec 18, 2026 | Quote: have we made this before? | not in this repo | https://www.instagram.com/reel/DhE_u_WhBzK/ |
+| Dec 19, 2026 | Charades | reels/dts2-charades.mp4 | https://www.instagram.com/reel/DhHKHHkpjPo/ |
+| Dec 19, 2026 | No drawing | reels/dts3-no-drawing.mp4 | https://www.instagram.com/reel/DhIaXRhxsvI/ |
+| Dec 20, 2026 | The Friday quote | reels/fq1-friday-quote.mp4 | https://www.instagram.com/reel/DhLGt82t35c/ |
+| Dec 21, 2026 | The Monday after he retired | reels/mr2-monday-retired.mp4 | https://www.instagram.com/reel/DhNP1LdudAJ/ |
+| Dec 21, 2026 | The napkin sketch | reels/np3-napkin-sketch.mp4 | https://www.instagram.com/reel/DhN0PEZq_PV/ |
+| Dec 22, 2026 | Two plants, one part | reels/tp4-two-plants.mp4 | https://www.instagram.com/reel/DhPdEeEiNH6/ |
+| Dec 23, 2026 | The race | reels/rc6-the-race.mp4 | https://www.instagram.com/reel/DhRtUg9tvbb/ |
+
+Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted from Instagram on Dec 20, 2026.
+
+## Stories (posted Dec 21, 2026, live for 24 hours)
+
+| Story | File |
+|---|---|
+| Twin quiz (CAD Finder) | reels/sa1-story-twin-quiz.mp4 |
+| Three tools | reels/sb2-story-three-tools.mp4 |
+| Why is this hole here? (memory layer) | reels/sc3-story-why-hole.mp4 |
+
+## Made but not posted yet
+
+ib7-i-am-the-bracket, nd8-doodle-detective, dh9-diary-new-hire, st10-spot-the-twin (not in this repo yet), and cs5-cheaper-supplier (next in QUEUE.md).

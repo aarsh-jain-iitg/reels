@@ -2,11 +2,11 @@
 
 Post in this order, one at a time, each only after Aarsh says yes. Video URL: https://raw.githubusercontent.com/aarsh-jain-iitg/reels/claude/project-thread-2u4hbt/reels/<file>.mp4 . Post with Instagram's AI info label on.
 
-Already posted: fq1-friday-quote (Dec 20, 2026).
+Already posted: see POSTED.md. Next up: 4. The cheaper supplier.
 
 ## 1. The Monday after he retired (memory layer)
 File: reels/mr2-monday-retired.mp4 (cover: reels/mr2-monday-retired-cover.jpg)
-Status: queued
+Status: posted Dec 21, 2026
 
 Caption:
 ```
@@ -18,7 +18,7 @@ Reach us at info@parikalp.com
 
 ## 2. The napkin sketch (Doodle to Search)
 File: reels/np3-napkin-sketch.mp4 (cover: reels/np3-napkin-sketch-cover.jpg)
-Status: queued
+Status: posted Dec 21, 2026
 
 Caption:
 ```
@@ -30,7 +30,7 @@ Reach us at info@parikalp.com
 
 ## 3. Two plants, one part (CAD Finder)
 File: reels/tp4-two-plants.mp4 (cover: reels/tp4-two-plants-cover.jpg)
-Status: queued
+Status: posted Dec 22, 2026
 
 Caption:
 ```
@@ -51,3 +51,7 @@ The memory layer in Parikalp keeps the reasons behind your specs, so you can ask
 Reach us at info@parikalp.com
 #engineering #mechanicalengineering #designengineering #manufacturing #engineeringhumor #storytime #parikalp
 ```
+
+## 5. The race (CAD Finder)
+File: reels/rc6-the-race.mp4 (cover: reels/rc6-the-race-cover.jpg)
+Status: posted Dec 23, 2026
