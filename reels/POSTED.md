@@ -36,6 +36,14 @@ Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted fr
 | Three tools | reels/sb2-story-three-tools.mp4 |
 | Why is this hole here? (memory layer) | reels/sc3-story-why-hole.mp4 |
 
+## Stories (posted Dec 23, 2026, 1:03 PM IST, still frames, live for 24 hours)
+
+| Story | File |
+|---|---|
+| Question: have you ever redrawn a part? | stories/st7-question.jpg |
+| Sneak peek: CAD Finder | stories/st8-sneak-peek.jpg |
+| Reach out: QR and email | stories/st9-reach-out.jpg |
+
 ## Made but not posted yet
 
 ib7-i-am-the-bracket, nd8-doodle-detective, dh9-diary-new-hire, st10-spot-the-twin (not in this repo yet), and cs5-cheaper-supplier (next in QUEUE.md).
