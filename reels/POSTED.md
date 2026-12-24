@@ -28,7 +28,7 @@ Every reel that has been posted to @parikalp.me, oldest first, with its file in 
 | Dec 22, 2026 | Two plants, one part | reels/tp4-two-plants.mp4 | https://www.instagram.com/reel/DhPdEeEiNH6/ |
 | Dec 23, 2026 | The race | reels/rc6-the-race.mp4 | https://www.instagram.com/reel/DhRtUg9tvbb/ |
 | Dec 24, 2026 | I am the bracket | reels/ib7-i-am-the-bracket.mp4 | https://www.instagram.com/reel/DhT-Im6BCTE/ |
-| Dec 24, 2026 | The doodle detective | reels/nd8-doodle-detective.mp4 | https://www.instagram.com/reel/DhVEdMAgBYU/ |
+| Dec 24, 2026 | The doodle detective (reposted with its cover at Aarsh's ask; first post DhVEdMAgBYU had no cover and was deleted) | reels/nd8-doodle-detective.mp4 | https://www.instagram.com/reel/DhVP4d1tM3H/ |
 
 Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted from Instagram on Dec 20, 2026.
 
