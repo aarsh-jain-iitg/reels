@@ -55,3 +55,7 @@ Reach us at info@parikalp.com
 ## 5. The race (CAD Finder)
 File: reels/rc6-the-race.mp4 (cover: reels/rc6-the-race-cover.jpg)
 Status: posted Dec 23, 2026
+
+## 6. I am the bracket (memory layer)
+File: reels/ib7-i-am-the-bracket.mp4 (cover: reels/ib7-i-am-the-bracket-cover.jpg)
+Status: posted Dec 24, 2026
