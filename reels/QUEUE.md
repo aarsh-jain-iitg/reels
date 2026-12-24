@@ -59,3 +59,7 @@ Status: posted Dec 23, 2026
 ## 6. I am the bracket (memory layer)
 File: reels/ib7-i-am-the-bracket.mp4 (cover: reels/ib7-i-am-the-bracket-cover.jpg)
 Status: posted Dec 24, 2026
+
+## 7. The doodle detective (Doodle to Search)
+File: reels/nd8-doodle-detective.mp4 (cover: reels/nd8-doodle-detective-cover.jpg)
+Status: posted Dec 24, 2026
