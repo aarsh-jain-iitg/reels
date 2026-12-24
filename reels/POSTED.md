@@ -4,7 +4,7 @@ Rule from Aarsh (Dec 24, 2026): never post a reel listed here again, even if it 
 
 Every reel that has been posted to @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 24, 2026.
 
-## Reels (20 live)
+## Reels (20 posted)
 
 | Posted | Reel | File | Instagram |
 |---|---|---|---|
