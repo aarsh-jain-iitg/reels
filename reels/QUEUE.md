@@ -63,3 +63,7 @@ Status: posted Dec 24, 2026
 ## 7. The doodle detective (Doodle to Search)
 File: reels/nd8-doodle-detective.mp4 (cover: reels/nd8-doodle-detective-cover.jpg)
 Status: posted Dec 24, 2026
+
+## 8. The diary of a new hire (memory layer)
+File: reels/dh9-diary-new-hire.mp4 (cover: reels/dh9-diary-new-hire-cover.jpg)
+Status: posted Dec 25, 2026 (1:40 AM IST), with its cover

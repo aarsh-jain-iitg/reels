@@ -4,7 +4,7 @@ Rule from Aarsh (Dec 24, 2026): never post a reel listed here again, even if it 
 
 Every reel that has been posted to @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 24, 2026.
 
-## Reels (21 posted)
+## Reels (22 posted)
 
 | Posted | Reel | File | Instagram |
 |---|---|---|---|
@@ -29,6 +29,7 @@ Every reel that has been posted to @parikalp.me, oldest first, with its file in 
 | Dec 23, 2026 | The race | reels/rc6-the-race.mp4 | https://www.instagram.com/reel/DhRtUg9tvbb/ |
 | Dec 24, 2026 | I am the bracket | reels/ib7-i-am-the-bracket.mp4 | https://www.instagram.com/reel/DhT-Im6BCTE/ |
 | Dec 24, 2026 | The doodle detective (reposted with its cover at Aarsh's ask; first post DhVEdMAgBYU had no cover and was deleted) | reels/nd8-doodle-detective.mp4 | https://www.instagram.com/reel/DhVP4d1tM3H/ |
+| Dec 24, 2026 | The diary of a new hire | reels/dh9-diary-new-hire.mp4 | https://www.instagram.com/reel/DhWBwJWAzAa/ |
 
 Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted from Instagram on Dec 20, 2026.
 
@@ -50,4 +51,4 @@ Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted fr
 
 ## Made but not posted yet
 
-dh9-diary-new-hire, st10-spot-the-twin (not in this repo yet), and cs5-cheaper-supplier (next in QUEUE.md).
+st10-spot-the-twin (not in this repo yet), and cs5-cheaper-supplier (next in QUEUE.md).
