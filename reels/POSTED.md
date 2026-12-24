@@ -1,6 +1,8 @@
 # Posted to Instagram (@parikalp.me)
 
-Every reel that is live on @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 24, 2026.
+Rule from Aarsh (Dec 24, 2026): never post a reel listed here again, even if it was deleted from Instagram. Aarsh deletes underperforming reels himself. Check this list before offering any reel.
+
+Every reel that has been posted to @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 24, 2026.
 
 ## Reels (20 live)
 
