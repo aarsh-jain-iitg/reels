@@ -67,3 +67,7 @@ Status: posted Dec 24, 2026
 ## 8. The diary of a new hire (memory layer)
 File: reels/dh9-diary-new-hire.mp4 (cover: reels/dh9-diary-new-hire-cover.jpg)
 Status: posted Dec 25, 2026 (1:40 AM IST), with its cover
+
+## 9. Spot the twin (CAD Finder)
+File: reels/st10-spot-the-twin.mp4 (cover: reels/st10-spot-the-twin-cover.jpg)
+Status: posted Dec 25, 2026 (11:00 AM IST), with its cover
