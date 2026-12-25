@@ -51,6 +51,12 @@ Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted fr
 | Sneak peek: CAD Finder | stories/st8-sneak-peek.jpg |
 | Reach out: QR and email | stories/st9-reach-out.jpg |
 
+## Stories (posted Dec 25, 2026, 8:11 PM IST, still frame, live for 24 hours)
+
+| Story | File |
+|---|---|
+| The cracked housing: new series, new episode every day at 8 PM | reels/st11-series-8pm.jpg |
+
 ## Made but not posted yet
 
 cs5-cheaper-supplier (next in QUEUE.md).
