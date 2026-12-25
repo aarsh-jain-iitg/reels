@@ -56,6 +56,7 @@ Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted fr
 | Story | File |
 |---|---|
 | The cracked housing: new series, new episode every day at 8 PM | reels/st11-series-8pm.jpg |
+| Reach out: QR and email (posted again at Aarsh's ask, 8:14 PM IST) | stories/st9-reach-out.jpg |
 
 ## Made but not posted yet
 
