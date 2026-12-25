@@ -4,7 +4,7 @@ Rule from Aarsh (Dec 24, 2026): never post a reel listed here again, even if it 
 
 Every reel that has been posted to @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 25, 2026.
 
-## Reels (23 posted)
+## Reels (24 posted)
 
 | Posted | Reel | File | Instagram |
 |---|---|---|---|
@@ -31,6 +31,7 @@ Every reel that has been posted to @parikalp.me, oldest first, with its file in 
 | Dec 24, 2026 | The doodle detective (reposted with its cover at Aarsh's ask; first post DhVEdMAgBYU had no cover and was deleted) | reels/nd8-doodle-detective.mp4 | https://www.instagram.com/reel/DhVP4d1tM3H/ |
 | Dec 24, 2026 | The diary of a new hire | reels/dh9-diary-new-hire.mp4 | https://www.instagram.com/reel/DhWBwJWAzAa/ |
 | Dec 25, 2026 | Spot the twin | reels/st10-spot-the-twin.mp4 | https://www.instagram.com/reel/DhXBzyXBMus/ |
+| Dec 25, 2026 | The cracked housing, ep 1: The crack | reels/cr1-the-crack.mp4 | https://www.instagram.com/reel/DhYAl5vqFxF/ |
 
 Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted from Instagram on Dec 20, 2026.
 
