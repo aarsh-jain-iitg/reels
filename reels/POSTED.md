@@ -4,7 +4,7 @@ Rule from Aarsh (Dec 24, 2026): never post a reel listed here again, even if it 
 
 Every reel that has been posted to @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 25, 2026.
 
-## Reels (29 posted)
+## Reels (30 posted)
 
 | Posted | Reel | File | Instagram |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Every reel that has been posted to @parikalp.me, oldest first, with its file in 
 | Dec 28, 2026 | The cracked housing, ep 4: The other parts | reels/cr4-other-parts.mp4 | https://www.instagram.com/reel/DhftYMSBONm/ |
 | Dec 28, 2026 | I am the extra hole | reels/s1-extra-hole.mp4 | https://www.instagram.com/reel/DhfwNxkBxvu/ |
 | Dec 29, 2026 | The cracked housing, ep 5 (finale): The audit | reels/cr5-the-audit.mp4 | https://www.instagram.com/reel/DhiTafQMsKW/ |
+| Dec 29, 2026 | Who wins? Round 2 | reels/s2-who-wins-2.mp4 | https://www.instagram.com/reel/DhiYc8dpSLL/ |
 
 Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted from Instagram on Dec 20, 2026.
 
