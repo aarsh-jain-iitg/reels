@@ -65,6 +65,14 @@ Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted fr
 | The cracked housing: new series, new episode every day at 8 PM | reels/st11-series-8pm.jpg |
 | Reach out: QR and email (posted again at Aarsh's ask, 8:14 PM IST) | stories/st9-reach-out.jpg |
 
+## Stories (posted Jan 1, 2027, ~12:05 AM IST, New Year clips, live for 24 hours)
+
+| Story | File |
+|---|---|
+| New Year resolution: file names, Jan 1 to Jan 3 | reels/stories/ny-a-resolution.mp4 |
+| Midnight on the shop floor: one Happy New Year | reels/stories/ny-c-countdown.mp4 |
+| Happy New Year 2027 from Parikalp: QR and email, with music | reels/stories/ny-d-happy-new-year.mp4 |
+
 ## Made but not posted yet
 
-cs5-cheaper-supplier (next in QUEUE.md).
+s4-bought-three-times, s5-whos-right, cs5-cheaper-supplier.
