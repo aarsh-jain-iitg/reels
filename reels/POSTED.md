@@ -4,7 +4,7 @@ Rule from Aarsh (Dec 24, 2026): never post a reel listed here again, even if it 
 
 Every reel that has been posted to @parikalp.me, oldest first, with its file in this repo and its Instagram link. Updated Dec 25, 2026.
 
-## Reels (31 posted)
+## Reels (32 posted)
 
 | Posted | Reel | File | Instagram |
 |---|---|---|---|
@@ -39,6 +39,7 @@ Every reel that has been posted to @parikalp.me, oldest first, with its file in 
 | Dec 29, 2026 | The cracked housing, ep 5 (finale): The audit | reels/cr5-the-audit.mp4 | https://www.instagram.com/reel/DhiTafQMsKW/ |
 | Dec 29, 2026 | Who wins? Round 2 | reels/s2-who-wins-2.mp4 | https://www.instagram.com/reel/DhiYc8dpSLL/ |
 | Dec 31, 2026 | The 2 AM call | reels/s3-two-am-call.mp4 | https://www.instagram.com/reel/DhnCS-rpZKg/ |
+| Jan 2, 2027 | Bought three times | reels/s4-bought-three-times.mp4 | https://www.instagram.com/reel/DhqqFSCqgNl/ |
 
 Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted from Instagram on Dec 20, 2026.
 
@@ -75,4 +76,4 @@ Removed: io1-final-final (reels/io1-final-final.mp4) was posted, then deleted fr
 
 ## Made but not posted yet
 
-s4-bought-three-times, s5-whos-right, cs5-cheaper-supplier.
+s5-whos-right, cs5-cheaper-supplier.
